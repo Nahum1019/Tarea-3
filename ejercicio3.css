@@ -1,0 +1,147 @@
+body {
+  background-color: cornflowerblue;
+}
+
+header {
+  background-color: mediumpurple;
+  color: black;
+  text-align: center;
+
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+
+  border-top-left-radius:     10px;
+  border-top-right-radius:    20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius:  40px;
+}
+
+nav {
+  background-color: seagreen;
+  text-align: center;
+
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+
+  border-top-left-radius:     10px;
+  border-top-right-radius:    20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius:  40px;
+}
+
+nav a {
+  display: inline-block;
+  text-decoration: none;
+  color: black;
+  background-color: gray;
+
+  margin-top:    20px;
+  margin-right:  30px;
+  margin-bottom: 40px;
+  margin-left:   50px;
+
+  padding-top:    10px;
+  padding-right:  15px;
+  padding-bottom: 20px;
+  padding-left:   25px;
+
+  border-top:    2px solid red;
+  border-right:  4px dotted blue;
+  border-bottom: 6px double green;
+  border-left:   3px dashed black;
+
+  border-top-left-radius:     10px;
+  border-top-right-radius:    20px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius:  40px;
+}
+/*article*/
+article {
+    margin: 20px 30px 40px 50px;
+    padding: 10px 15px 20px 25px;
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+    border-radius: 10px 20px 30px 40px;
+    min-width: 300px;
+    background-color: brown;
+    color:black;
+    font-family: 'Times New Roman', Times, serif;
+}
+/*aside*/
+aside {
+    margin: 20px 30px 40px 50px;
+    padding: 10px 15px 20px 25px;
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+    border-radius: 10px 20px 30px 40px;
+    min-width: 300px;
+    background-color: brown;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+}
+section {
+    margin: 20px 30px 40px 50px;
+    padding: 10px 15px 20px 25px;
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+    border-radius: 10px 20px 30px 40px;
+    min-width: 300px;
+    background-color: brown;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+}
+/*footer*/
+footer {
+    margin: 20px 30px 40px 50px;
+    padding: 10px 15px 20px 25px;
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+    border-radius: 10px 20px 30px 40px;
+    min-width: 300px;
+    background-color: darkslateblue;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    }
+/*Grid se usapara que article y aside queden lado a lado */
+.main-inicio {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    background-color: transparent;
+}
+
+section {
+    grid-column: 1 / -1;
+}
